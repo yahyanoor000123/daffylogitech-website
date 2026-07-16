@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" fill="none">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#062B4A"/>
+    <stop offset="1" stop-color="#031D34"/>
+  </linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#45BAD3"/>
+    <stop offset="1" stop-color="#0F86A7"/>
+  </linearGradient>
+  <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFDF8"/>
+    <stop offset="1" stop-color="#F3E8D4"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#001426" flood-opacity=".35"/>
+  </filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="35"/>
+  </filter>
+</defs>
+
+<rect width="1000" height="760" rx="42" fill="url(#bg)"/>
+<circle cx="130" cy="640" r="240" fill="#18A3C7" opacity=".12" filter="url(#soft)"/>
+<g opacity=".11" stroke="#fff">
+  <path d="M0 95H1000M0 190H1000M0 285H1000M0 380H1000M0 475H1000M0 570H1000M0 665H1000"/>
+  <path d="M100 0V760M200 0V760M300 0V760M400 0V760M500 0V760M600 0V760M700 0V760M800 0V760M900 0V760"/>
+</g>
+<g filter="url(#shadow)">
+  <rect x="76" y="82" width="536" height="596" rx="34" fill="#FFFDF8"/>
+  <text x="112" y="128" fill="#031D34" font-family="Arial,sans-serif" font-size="25" font-weight="700">Connected Fleet</text>
+  <text x="112" y="157" fill="#657481" font-family="Arial,sans-serif" font-size="13">Device, video and compliance overview</text>
+  <rect x="112" y="191" width="210" height="104" rx="19" fill="#F6F8FA"/>
+  <text x="134" y="220" fill="#657481" font-family="Arial,sans-serif" font-size="10">ONLINE DEVICES</text>
+  <text x="134" y="262" fill="#031D34" font-family="Arial,sans-serif" font-size="31" font-weight="700">1,482</text>
+  <circle cx="288" cy="245" r="11" fill="#18A3C7"/>
+  <rect x="340" y="191" width="236" height="104" rx="19" fill="#062B4A"/>
+  <text x="363" y="220" fill="#45BAD3" font-family="Arial,sans-serif" font-size="10">SAFETY EVENTS</text>
+  <text x="363" y="262" fill="#fff" font-family="Arial,sans-serif" font-size="31" font-weight="700">27</text>
+  <rect x="112" y="318" width="464" height="198" rx="21" fill="#F6F8FA"/>
+  <text x="136" y="350" fill="#031D34" font-family="Arial,sans-serif" font-size="15" font-weight="700">Live device network</text>
+  <path d="M143 458C190 425 218 445 252 400C289 351 329 418 365 382C410 338 442 410 489 365C518 337 542 352 557 333" stroke="#18A3C7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M143 477H551" stroke="#CBD4DC" stroke-width="2" stroke-dasharray="5 7"/>
+  <g fill="#18A3C7" stroke="#fff" stroke-width="3">
+    <circle cx="143" cy="458" r="7"/><circle cx="252" cy="400" r="7"/><circle cx="365" cy="382" r="7"/><circle cx="489" cy="365" r="7"/><circle cx="557" cy="333" r="7"/>
+  </g>
+  <rect x="112" y="538" width="464" height="105" rx="19" fill="#F6F8FA"/>
+  <text x="136" y="568" fill="#031D34" font-family="Arial,sans-serif" font-size="14" font-weight="700">Recent camera event</text>
+  <rect x="136" y="584" width="68" height="38" rx="10" fill="#062B4A"/>
+  <circle cx="170" cy="603" r="12" fill="#18A3C7"/>
+  <circle cx="170" cy="603" r="5" fill="#031D34"/>
+  <rect x="219" y="589" width="119" height="8" rx="4" fill="#031D34"/>
+  <rect x="219" y="607" width="82" height="6" rx="3" fill="#CBD4DC"/>
+  <rect x="456" y="588" width="94" height="28" rx="14" fill="#18A3C7" opacity=".14"/>
+  <text x="474" y="606" fill="#0F86A7" font-family="Arial,sans-serif" font-size="9" font-weight="700">REVIEWED</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="650" y="112" width="280" height="212" rx="34" fill="#0A1620"/>
+  <rect x="672" y="134" width="236" height="146" rx="22" fill="#111F2A"/>
+  <circle cx="790" cy="207" r="58" fill="#05101A" stroke="#263D4B" stroke-width="10"/>
+  <circle cx="790" cy="207" r="35" fill="#0B2B3E" stroke="#18A3C7" stroke-width="5"/>
+  <circle cx="790" cy="207" r="13" fill="#031D34"/>
+  <rect x="739" y="290" width="102" height="20" rx="10" fill="#07131D"/>
+  <circle cx="895" cy="159" r="6" fill="#FF3B30"/>
+  <text x="698" y="169" fill="#45BAD3" font-family="Arial,sans-serif" font-size="10" font-weight="700">HD DASH CAM</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="685" y="370" width="224" height="280" rx="30" fill="#111F2A"/>
+  <rect x="708" y="396" width="178" height="154" rx="19" fill="#E9F0F3"/>
+  <text x="732" y="431" fill="#657481" font-family="Arial,sans-serif" font-size="10" font-weight="700">ELD STATUS</text>
+  <text x="732" y="474" fill="#031D34" font-family="Arial,sans-serif" font-size="30" font-weight="700">ONLINE</text>
+  <rect x="732" y="495" width="88" height="8" rx="4" fill="#18A3C7"/>
+  <rect x="732" y="514" width="125" height="6" rx="3" fill="#CBD4DC"/>
+  <circle cx="797" cy="593" r="27" fill="#07131D" stroke="#243B49" stroke-width="7"/>
+  <circle cx="797" cy="593" r="8" fill="#18A3C7"/>
+  <rect x="733" y="631" width="128" height="7" rx="3.5" fill="#2A414F"/>
+</g>
+<g filter="url(#shadow)">
+  <rect x="618" y="585" width="155" height="80" rx="22" fill="#FFFDF8"/>
+  <circle cx="650" cy="625" r="17" fill="#18A3C7"/>
+  <path d="M643 625L648 630L658 619" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="680" y="617" fill="#657481" font-family="Arial,sans-serif" font-size="9" font-weight="700">DEVICE HEALTH</text>
+  <text x="680" y="638" fill="#031D34" font-family="Arial,sans-serif" font-size="14" font-weight="700">All systems normal</text>
+</g>
+</svg>

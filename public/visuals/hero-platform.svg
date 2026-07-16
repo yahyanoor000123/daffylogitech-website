@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="940" viewBox="0 0 1200 940" fill="none">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#062B4A"/>
+    <stop offset="1" stop-color="#031D34"/>
+  </linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#45BAD3"/>
+    <stop offset="1" stop-color="#0F86A7"/>
+  </linearGradient>
+  <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFDF8"/>
+    <stop offset="1" stop-color="#F3E8D4"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#001426" flood-opacity=".35"/>
+  </filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="35"/>
+  </filter>
+</defs>
+
+<rect width="1200" height="940" rx="54" fill="url(#bg)"/>
+<circle cx="1020" cy="90" r="230" fill="#18A3C7" opacity=".12" filter="url(#soft)"/>
+<circle cx="120" cy="850" r="260" fill="#0F86A7" opacity=".12" filter="url(#soft)"/>
+<g opacity=".13" stroke="#fff">
+  <path d="M0 118H1200M0 236H1200M0 354H1200M0 472H1200M0 590H1200M0 708H1200M0 826H1200"/>
+  <path d="M120 0V940M240 0V940M360 0V940M480 0V940M600 0V940M720 0V940M840 0V940M960 0V940M1080 0V940"/>
+</g>
+<rect x="72" y="70" width="760" height="720" rx="34" fill="#FFFDF8" filter="url(#shadow)"/>
+<rect x="72" y="70" width="760" height="76" rx="34" fill="#FBF5E9"/>
+<circle cx="117" cy="108" r="8" fill="#18A3C7"/>
+<circle cx="145" cy="108" r="8" fill="#CBD4DC"/>
+<circle cx="173" cy="108" r="8" fill="#CBD4DC"/>
+<rect x="213" y="96" width="160" height="23" rx="11.5" fill="#E8EEF2"/>
+<rect x="94" y="170" width="142" height="592" rx="22" fill="#062B4A"/>
+<rect x="115" y="203" width="72" height="11" rx="5.5" fill="#45BAD3"/>
+<rect x="115" y="248" width="95" height="34" rx="12" fill="#ffffff" opacity=".12"/>
+<rect x="128" y="259" width="50" height="9" rx="4.5" fill="#fff" opacity=".85"/>
+<g fill="#fff" opacity=".45">
+  <rect x="128" y="315" width="66" height="9" rx="4.5"/>
+  <rect x="128" y="359" width="74" height="9" rx="4.5"/>
+  <rect x="128" y="403" width="55" height="9" rx="4.5"/>
+  <rect x="128" y="447" width="70" height="9" rx="4.5"/>
+  <rect x="128" y="491" width="62" height="9" rx="4.5"/>
+</g>
+<text x="270" y="207" fill="#031D34" font-family="Arial, sans-serif" font-weight="700" font-size="27">Global Operations</text>
+<text x="270" y="238" fill="#657481" font-family="Arial, sans-serif" font-size="15">Software, logistics and connected fleet overview</text>
+<g>
+  <rect x="270" y="272" width="155" height="104" rx="18" fill="#F6F8FA"/>
+  <text x="292" y="301" fill="#657481" font-family="Arial, sans-serif" font-size="12">ACTIVE SHIPMENTS</text>
+  <text x="292" y="341" fill="#031D34" font-family="Arial, sans-serif" font-size="31" font-weight="700">2,486</text>
+  <path d="M292 356C319 344 338 365 362 348C381 335 400 342 409 329" stroke="#18A3C7" stroke-width="4" stroke-linecap="round"/>
+  <rect x="443" y="272" width="155" height="104" rx="18" fill="#F6F8FA"/>
+  <text x="465" y="301" fill="#657481" font-family="Arial, sans-serif" font-size="12">SYSTEM HEALTH</text>
+  <text x="465" y="341" fill="#031D34" font-family="Arial, sans-serif" font-size="31" font-weight="700">99.9%</text>
+  <circle cx="571" cy="335" r="10" fill="#18A3C7"/>
+  <rect x="616" y="272" width="184" height="104" rx="18" fill="#062B4A"/>
+  <text x="638" y="301" fill="#45BAD3" font-family="Arial, sans-serif" font-size="12">CONNECTED DEVICES</text>
+  <text x="638" y="341" fill="#fff" font-family="Arial, sans-serif" font-size="31" font-weight="700">1,904</text>
+</g>
+<rect x="270" y="402" width="530" height="214" rx="22" fill="#F6F8FA"/>
+<text x="294" y="434" fill="#031D34" font-family="Arial, sans-serif" font-weight="700" font-size="17">Live network</text>
+<path d="M306 559C360 508 410 531 455 478C493 433 536 493 584 455C644 407 692 474 761 431" stroke="#CBD4DC" stroke-width="3" stroke-dasharray="7 8"/>
+<path d="M316 545C375 506 414 539 463 492C513 443 553 505 604 469C654 434 710 471 763 442" stroke="#18A3C7" stroke-width="5" stroke-linecap="round"/>
+<g fill="#18A3C7" stroke="#fff" stroke-width="4">
+  <circle cx="316" cy="545" r="9"/><circle cx="463" cy="492" r="9"/><circle cx="604" cy="469" r="9"/><circle cx="763" cy="442" r="9"/>
+</g>
+<rect x="270" y="640" width="255" height="96" rx="18" fill="#F6F8FA"/>
+<rect x="294" y="663" width="46" height="46" rx="14" fill="#18A3C7"/>
+<path d="M305 688H329M311 679H323M311 697H323" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<text x="355" y="674" fill="#657481" font-family="Arial, sans-serif" font-size="12">ENTERPRISE WORKFLOWS</text>
+<text x="355" y="704" fill="#031D34" font-family="Arial, sans-serif" font-size="18" font-weight="700">Automation online</text>
+<rect x="545" y="640" width="255" height="96" rx="18" fill="#F6F8FA"/>
+<rect x="569" y="663" width="46" height="46" rx="14" fill="#062B4A"/>
+<circle cx="592" cy="686" r="10" stroke="#45BAD3" stroke-width="3"/>
+<text x="630" y="674" fill="#657481" font-family="Arial, sans-serif" font-size="12">FLEET SAFETY</text>
+<text x="630" y="704" fill="#031D34" font-family="Arial, sans-serif" font-size="18" font-weight="700">Devices connected</text>
+<g filter="url(#shadow)">
+  <rect x="770" y="142" width="360" height="274" rx="30" fill="#0A3B61"/>
+  <text x="803" y="182" fill="#45BAD3" font-family="Arial, sans-serif" font-size="12" font-weight="700">LIVE MARKET VIEW</text>
+  <path d="M824 266C867 212 925 233 963 200C1006 164 1045 221 1081 188" stroke="#18A3C7" stroke-width="3" stroke-dasharray="6 7"/>
+  <path d="M817 339C860 292 904 327 945 281C989 230 1032 284 1091 246" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-dasharray="6 7"/>
+  <g fill="#45BAD3" stroke="#fff" stroke-width="3">
+    <circle cx="824" cy="266" r="8"/><circle cx="963" cy="200" r="8"/><circle cx="1081" cy="188" r="8"/>
+  </g>
+  <g fill="#fff" opacity=".9">
+    <rect x="803" y="365" width="83" height="9" rx="4.5"/>
+    <rect x="901" y="365" width="112" height="9" rx="4.5" opacity=".35"/>
+  </g>
+</g>
+<g filter="url(#shadow)">
+  <rect x="862" y="462" width="260" height="186" rx="26" fill="#FFFDF8"/>
+  <text x="889" y="496" fill="#657481" font-family="Arial, sans-serif" font-size="12" font-weight="700">MOBILE OPERATIONS</text>
+  <rect x="889" y="520" width="206" height="48" rx="14" fill="#F6F8FA"/>
+  <circle cx="913" cy="544" r="10" fill="#18A3C7"/>
+  <rect x="933" y="536" width="96" height="8" rx="4" fill="#031D34"/>
+  <rect x="933" y="550" width="65" height="6" rx="3" fill="#CBD4DC"/>
+  <rect x="889" y="582" width="124" height="34" rx="17" fill="#062B4A"/>
+  <text x="910" y="603" fill="#fff" font-family="Arial, sans-serif" font-size="12" font-weight="700">VIEW ROUTE</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="807" y="692" width="318" height="120" rx="26" fill="url(#cream)"/>
+  <rect x="833" y="718" width="64" height="64" rx="20" fill="#031D34"/>
+  <path d="M849 750H881M865 734V766" stroke="#45BAD3" stroke-width="4" stroke-linecap="round"/>
+  <text x="919" y="738" fill="#657481" font-family="Arial, sans-serif" font-size="12" font-weight="700">UNIFIED ECOSYSTEM</text>
+  <text x="919" y="770" fill="#031D34" font-family="Arial, sans-serif" font-size="20" font-weight="700">Built to scale globally</text>
+</g>
+</svg>

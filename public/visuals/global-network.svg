@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" fill="none">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#062B4A"/>
+    <stop offset="1" stop-color="#031D34"/>
+  </linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#45BAD3"/>
+    <stop offset="1" stop-color="#0F86A7"/>
+  </linearGradient>
+  <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFDF8"/>
+    <stop offset="1" stop-color="#F3E8D4"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#001426" flood-opacity=".35"/>
+  </filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="35"/>
+  </filter>
+</defs>
+
+<rect width="1100" height="760" rx="38" fill="url(#bg)"/>
+<circle cx="550" cy="380" r="330" fill="#18A3C7" opacity=".06"/>
+<circle cx="550" cy="380" r="252" stroke="#fff" stroke-opacity=".08"/>
+<circle cx="550" cy="380" r="180" stroke="#fff" stroke-opacity=".07"/>
+<g fill="#B7DCE5" opacity=".28">
+  <path d="M154 261L207 207L289 180L336 214L391 225L420 278L390 322L326 313L279 350L217 331L180 296Z"/>
+  <path d="M349 359L401 342L436 369L445 432L414 489L382 537L351 493L337 425Z"/>
+  <path d="M489 195L546 173L589 185L610 220L578 246L527 237Z"/>
+  <path d="M525 277L587 252L661 263L697 308L677 349L622 357L590 407L547 389L519 339Z"/>
+  <path d="M666 213L734 183L832 211L884 254L847 290L773 279L731 321L682 298Z"/>
+  <path d="M742 334L809 315L866 351L840 390L779 398Z"/>
+  <path d="M817 463L868 447L918 481L892 527L840 529L808 496Z"/>
+</g>
+<g stroke="#18A3C7" stroke-width="3" stroke-linecap="round">
+  <path d="M270 266C391 126 547 176 650 302" stroke-dasharray="7 9"/>
+  <path d="M391 414C500 300 616 313 783 361" stroke-dasharray="7 9"/>
+  <path d="M650 302C750 232 841 291 868 489" stroke-dasharray="7 9"/>
+  <path d="M270 266C304 386 334 432 391 414" stroke-dasharray="7 9"/>
+</g>
+<g fill="#18A3C7" stroke="#fff" stroke-width="4">
+  <circle cx="270" cy="266" r="10"/>
+  <circle cx="391" cy="414" r="10"/>
+  <circle cx="650" cy="302" r="10"/>
+  <circle cx="783" cy="361" r="10"/>
+  <circle cx="868" cy="489" r="10"/>
+</g>
+<g filter="url(#shadow)">
+  <rect x="154" y="126" width="176" height="70" rx="20" fill="#FFFDF8"/>
+  <circle cx="186" cy="161" r="14" fill="#18A3C7"/>
+  <text x="211" y="155" fill="#657481" font-family="Arial,sans-serif" font-size="9" font-weight="700">AMERICAS</text>
+  <text x="211" y="174" fill="#031D34" font-family="Arial,sans-serif" font-size="13" font-weight="700">Product delivery</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="467" y="92" width="166" height="70" rx="20" fill="#FFFDF8"/>
+  <circle cx="498" cy="127" r="14" fill="#0A3B61"/>
+  <text x="523" y="121" fill="#657481" font-family="Arial,sans-serif" font-size="9" font-weight="700">EUROPE</text>
+  <text x="523" y="140" fill="#031D34" font-family="Arial,sans-serif" font-size="13" font-weight="700">Market-ready systems</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="740" y="124" width="184" height="70" rx="20" fill="#FFFDF8"/>
+  <circle cx="772" cy="159" r="14" fill="#18A3C7"/>
+  <text x="797" y="153" fill="#657481" font-family="Arial,sans-serif" font-size="9" font-weight="700">GCC &amp; MIDDLE EAST</text>
+  <text x="797" y="172" fill="#031D34" font-family="Arial,sans-serif" font-size="13" font-weight="700">Connected operations</text>
+</g>
+<g filter="url(#shadow)">
+  <rect x="699" y="563" width="177" height="70" rx="20" fill="#FFFDF8"/>
+  <circle cx="731" cy="598" r="14" fill="#0A3B61"/>
+  <text x="756" y="592" fill="#657481" font-family="Arial,sans-serif" font-size="9" font-weight="700">SOUTH ASIA</text>
+  <text x="756" y="611" fill="#031D34" font-family="Arial,sans-serif" font-size="13" font-weight="700">Engineering &amp; support</text>
+</g>
+<text x="550" y="699" text-anchor="middle" fill="#fff" opacity=".52" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">INTERNATIONAL PRODUCT DELIVERY NETWORK</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" fill="none">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#062B4A"/>
+    <stop offset="1" stop-color="#031D34"/>
+  </linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#45BAD3"/>
+    <stop offset="1" stop-color="#0F86A7"/>
+  </linearGradient>
+  <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFDF8"/>
+    <stop offset="1" stop-color="#F3E8D4"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#001426" flood-opacity=".35"/>
+  </filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="35"/>
+  </filter>
+</defs>
+
+<rect width="1000" height="720" rx="42" fill="url(#bg)"/>
+<circle cx="870" cy="120" r="200" fill="#18A3C7" opacity=".13" filter="url(#soft)"/>
+<rect x="58" y="48" width="884" height="624" rx="32" fill="#FFFDF8" filter="url(#shadow)"/>
+<rect x="58" y="48" width="884" height="62" rx="32" fill="#FBF5E9"/>
+<circle cx="91" cy="79" r="7" fill="#18A3C7"/><circle cx="114" cy="79" r="7" fill="#CBD4DC"/><circle cx="137" cy="79" r="7" fill="#CBD4DC"/>
+<rect x="84" y="132" width="542" height="516" rx="24" fill="#F6F8FA"/>
+<rect x="107" y="155" width="496" height="62" rx="18" fill="#FFFDF8"/>
+<text x="133" y="181" fill="#031D34" font-family="Arial,sans-serif" font-size="19" font-weight="700">Commerce Workspace</text>
+<rect x="468" y="171" width="109" height="30" rx="15" fill="#031D34"/>
+<text x="492" y="190" fill="#fff" font-family="Arial,sans-serif" font-size="10" font-weight="700">NEW ORDER</text>
+<g>
+  <rect x="107" y="238" width="148" height="98" rx="18" fill="#FFFDF8"/>
+  <text x="127" y="264" fill="#657481" font-family="Arial,sans-serif" font-size="10">NET SALES</text>
+  <text x="127" y="302" fill="#031D34" font-family="Arial,sans-serif" font-size="27" font-weight="700">$428K</text>
+  <rect x="269" y="238" width="148" height="98" rx="18" fill="#FFFDF8"/>
+  <text x="289" y="264" fill="#657481" font-family="Arial,sans-serif" font-size="10">B2B ORDERS</text>
+  <text x="289" y="302" fill="#031D34" font-family="Arial,sans-serif" font-size="27" font-weight="700">1,264</text>
+  <rect x="431" y="238" width="172" height="98" rx="18" fill="#062B4A"/>
+  <text x="451" y="264" fill="#45BAD3" font-family="Arial,sans-serif" font-size="10">PAYMENT RATE</text>
+  <text x="451" y="302" fill="#fff" font-family="Arial,sans-serif" font-size="27" font-weight="700">98.7%</text>
+</g>
+<rect x="107" y="358" width="496" height="154" rx="20" fill="#FFFDF8"/>
+<text x="130" y="389" fill="#031D34" font-family="Arial,sans-serif" font-size="14" font-weight="700">Sales by channel</text>
+<path d="M132 477C172 441 195 464 232 420C267 379 298 449 335 410C376 367 410 434 453 393C495 353 532 389 575 367" stroke="#18A3C7" stroke-width="4" stroke-linecap="round"/>
+<path d="M132 481H575" stroke="#CBD4DC" stroke-width="2" stroke-dasharray="5 7"/>
+<rect x="107" y="532" width="496" height="92" rx="20" fill="#FFFDF8"/>
+<g fill="#657481" font-family="Arial,sans-serif" font-size="9">
+  <text x="130" y="560">ORDER</text><text x="242" y="560">ACCOUNT</text><text x="390" y="560">VALUE</text><text x="493" y="560">STATUS</text>
+</g>
+<rect x="130" y="578" width="68" height="7" rx="3.5" fill="#031D34"/>
+<rect x="242" y="578" width="102" height="7" rx="3.5" fill="#CBD4DC"/>
+<rect x="390" y="578" width="62" height="7" rx="3.5" fill="#CBD4DC"/>
+<rect x="493" y="570" width="83" height="23" rx="11.5" fill="#18A3C7" opacity=".14"/>
+<text x="510" y="585" fill="#0F86A7" font-family="Arial,sans-serif" font-size="9" font-weight="700">PAID</text>
+<g filter="url(#shadow)">
+  <rect x="658" y="136" width="250" height="324" rx="34" fill="#061727"/>
+  <rect x="672" y="150" width="222" height="296" rx="26" fill="#FFFDF8"/>
+  <rect x="744" y="161" width="78" height="17" rx="8.5" fill="#061727"/>
+  <text x="696" y="214" fill="#031D34" font-family="Arial,sans-serif" font-size="19" font-weight="700">Account Shop</text>
+  <rect x="696" y="235" width="174" height="92" rx="18" fill="#062B4A"/>
+  <circle cx="747" cy="281" r="28" fill="#18A3C7"/>
+  <rect x="786" y="262" width="62" height="8" rx="4" fill="#fff"/>
+  <rect x="786" y="280" width="43" height="6" rx="3" fill="#fff" opacity=".45"/>
+  <rect x="696" y="345" width="82" height="70" rx="16" fill="#F6F8FA"/>
+  <rect x="788" y="345" width="82" height="70" rx="16" fill="#F6F8FA"/>
+  <circle cx="737" cy="373" r="14" fill="#18A3C7" opacity=".25"/>
+  <circle cx="829" cy="373" r="14" fill="#0A3B61" opacity=".25"/>
+  <rect x="710" y="398" width="54" height="6" rx="3" fill="#CBD4DC"/>
+  <rect x="802" y="398" width="54" height="6" rx="3" fill="#CBD4DC"/>
+</g>
+<g filter="url(#shadow)">
+  <rect x="687" y="496" width="221" height="112" rx="25" fill="#FFFDF8"/>
+  <circle cx="721" cy="532" r="16" fill="#635BFF"/>
+  <text x="750" y="526" fill="#657481" font-family="Arial,sans-serif" font-size="9" font-weight="700">STRIPE CONNECTED</text>
+  <text x="750" y="548" fill="#031D34" font-family="Arial,sans-serif" font-size="15" font-weight="700">Payments flowing</text>
+  <rect x="713" y="573" width="167" height="8" rx="4" fill="#E8EEF2"/>
+  <rect x="713" y="573" width="128" height="8" rx="4" fill="#18A3C7"/>
+</g>
+</svg>
